@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 
 import { AnswerFields } from "@/components/AnswerFields";
@@ -230,7 +231,7 @@ export function AdjudicationForm({
       {message ? (
         <div className="success-note" role="status">
           {message}{" "}
-          <a href={`/workspaces`}>Return to workspaces</a>
+          <Link href="/workspaces">Return to workspaces</Link>
         </div>
       ) : null}
       {error ? (
